@@ -1,0 +1,14 @@
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej2\obj\Debug\net8.0\ej2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej2\obj\Debug\net8.0\ej2.AssemblyInfoInputs.cache
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej2\obj\Debug\net8.0\ej2.AssemblyInfo.cs
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej2\obj\Debug\net8.0\ej2.csproj.CoreCompileInputs.cache
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej2\bin\Debug\net8.0\ej2.exe
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej2\bin\Debug\net8.0\ej2.deps.json
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej2\bin\Debug\net8.0\ej2.runtimeconfig.json
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej2\bin\Debug\net8.0\ej2.dll
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej2\bin\Debug\net8.0\ej2.pdb
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej2\obj\Debug\net8.0\ej2.dll
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej2\obj\Debug\net8.0\refint\ej2.dll
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej2\obj\Debug\net8.0\ej2.pdb
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej2\obj\Debug\net8.0\ej2.genruntimeconfig.cache
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej2\obj\Debug\net8.0\ref\ej2.dll

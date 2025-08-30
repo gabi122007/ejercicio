@@ -1,0 +1,14 @@
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej1\bin\Debug\net8.0\ej1.exe
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej1\bin\Debug\net8.0\ej1.deps.json
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej1\bin\Debug\net8.0\ej1.runtimeconfig.json
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej1\bin\Debug\net8.0\ej1.dll
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej1\bin\Debug\net8.0\ej1.pdb
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej1\obj\Debug\net8.0\ej1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej1\obj\Debug\net8.0\ej1.AssemblyInfoInputs.cache
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej1\obj\Debug\net8.0\ej1.AssemblyInfo.cs
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej1\obj\Debug\net8.0\ej1.csproj.CoreCompileInputs.cache
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej1\obj\Debug\net8.0\ej1.dll
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej1\obj\Debug\net8.0\refint\ej1.dll
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej1\obj\Debug\net8.0\ej1.pdb
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej1\obj\Debug\net8.0\ej1.genruntimeconfig.cache
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejercicios\ej1\obj\Debug\net8.0\ref\ej1.dll
