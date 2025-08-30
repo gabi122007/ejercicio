@@ -1,0 +1,14 @@
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejemplo\prueba2\obj\Debug\net8.0\prueba2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejemplo\prueba2\obj\Debug\net8.0\prueba2.AssemblyInfoInputs.cache
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejemplo\prueba2\obj\Debug\net8.0\prueba2.AssemblyInfo.cs
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejemplo\prueba2\obj\Debug\net8.0\prueba2.csproj.CoreCompileInputs.cache
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejemplo\prueba2\bin\Debug\net8.0\prueba2.exe
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejemplo\prueba2\bin\Debug\net8.0\prueba2.deps.json
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejemplo\prueba2\bin\Debug\net8.0\prueba2.runtimeconfig.json
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejemplo\prueba2\bin\Debug\net8.0\prueba2.dll
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejemplo\prueba2\bin\Debug\net8.0\prueba2.pdb
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejemplo\prueba2\obj\Debug\net8.0\prueba2.dll
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejemplo\prueba2\obj\Debug\net8.0\refint\prueba2.dll
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejemplo\prueba2\obj\Debug\net8.0\prueba2.pdb
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejemplo\prueba2\obj\Debug\net8.0\prueba2.genruntimeconfig.cache
+C:\Users\gabie\OneDrive\Documentos\universidad\programacion estructurada\ejemplo\prueba2\obj\Debug\net8.0\ref\prueba2.dll
